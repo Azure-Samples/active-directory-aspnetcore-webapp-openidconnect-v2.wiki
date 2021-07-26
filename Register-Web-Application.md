@@ -26,7 +26,7 @@ As a first step you'll need to:
    <details open=true>
    <summary>Expand/collapse screenshot</summary>
 
-     ![Overview page](https://github.com/Azure-Samples/active-directory-aspnetcore-webapp-openidconnect-v2/blob/master/ReadmeFiles/screenshot-overview.png)
+![Overview page](https://github.com/Azure-Samples/active-directory-aspnetcore-webapp-openidconnect-v2/blob/master/ReadmeFiles/screenshot-overview.png)
 
    </details>
 
