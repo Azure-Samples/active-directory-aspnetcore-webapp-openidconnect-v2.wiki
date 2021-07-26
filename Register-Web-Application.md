@@ -2,15 +2,15 @@
 
 As a first step you'll need to:
 
-1. Sign in to the [Azure portal](https://portal.azure.com) using either a work or school account or a personal Microsoft account.
-1. If your account is present in more than one Azure AD tenant, select your profile at the top right corner in the menu on top of the page, and then **switch directory**.
+##### 1. Sign in to the [Azure portal](https://portal.azure.com) using either a work or school account or a personal Microsoft account.
+##### 2. If your account is present in more than one Azure AD tenant, select your profile at the top right corner in the menu on top of the page, and then **switch directory**.
    Change your portal session to the desired Azure AD tenant.
 
 #### Register the webApp app (WebApp)
 
-1. Navigate to the Microsoft identity platform for developers [App registrations](https://go.microsoft.com/fwlink/?linkid=2083908) page.
-1. Select **New registration**.
-1. When the **Register an application page** appears, enter your application's registration information:
+##### 1. Navigate to the Microsoft identity platform for developers [App registrations](https://go.microsoft.com/fwlink/?linkid=2083908) page.
+##### 2. Select **New registration**.
+##### 3. When the **Register an application page** appears, enter your application's registration information:
    - In the **Name** section, enter a meaningful application name that will be displayed to users of the app, for example `WebApp`.
    - In the **Supported account types** section, select **Accounts in this organizational directory only ({tenant name})**.
      <details open=true>
@@ -21,16 +21,16 @@ As a first step you'll need to:
      </details>
      > Note that there are more than one redirect URIs. You'll need to add them from the **Authentication** tab later after the app has been created successfully.
      
-1. Select **Register** to create the application.
-1. On the app **Overview** page, find the **Application (client) ID** value and record it for later. You'll need it to configure the Visual Studio configuration file for this project.
+##### 4. Select **Register** to create the application.
+##### 5. On the app **Overview** page, find the **Application (client) ID** value and record it for later. You'll need it to configure the Visual Studio configuration file for this project.
    <details open=true>
    <summary>Expand/collapse screenshot</summary>
 
-     ![OVerview page](../../ReadmeFiles/screenshot-overview.png)
+     ![Overview page](https://github.com/Azure-Samples/active-directory-aspnetcore-webapp-openidconnect-v2/blob/master/ReadmeFiles/screenshot-overview.png)
 
    </details>
 
-1. In the list of pages for the app, select **Authentication**..
+##### 6. In the list of pages for the app, select **Authentication**..
    - In the Redirect URIs section, select **Web** in the combo-box and enter the following redirect URIs.
        - `https://localhost:44321/`
        - `https://localhost:44321/signin-oidc`
@@ -41,10 +41,10 @@ As a first step you'll need to:
      <details open=true>
      <summary>Expand/collapse screenshot</summary>
 
-       ![Authentication page](../../ReadmeFiles/screenshot-authentication.png)
+       ![Authentication page](https://github.com/Azure-Samples/active-directory-aspnetcore-webapp-openidconnect-v2/blob/master/ReadmeFiles/screenshot-authentication.png)
 
      </details>
 
-1. Select **Save**.
+##### 7. Select **Save**.
 
 > Note that unless the Web App calls a Web API, no certificate or secret is needed.
